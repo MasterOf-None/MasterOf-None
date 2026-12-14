@@ -24,8 +24,9 @@ echo "He replied:" > mylog | cat | pbcopy
 ```html
 <p>You are quoting Plato.</p>
 ```
-```sql
-SELECT '¯\\_(ツ)_/¯' AS ' ';
+```bash
+git blame my_idea.txt
+# Plato: 1. Me: 0. ¯\\_(ツ)_/¯
 ```
 ```bash
 cat << EOF > ./index.html

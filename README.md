@@ -3,7 +3,7 @@
 ```java
 System.out.println("Welcome to my repository 📫");
 ```
-```vbnet
+```vb
 Console.WriteLine("I'm so excited!");
 ````
 ```javascript
@@ -15,8 +15,8 @@ cout << "That's what I believe!" << "\n";
 ```c
 printf("Software is the art of the intangible ⚡");
 ```
-```PHP
-echo "When I said this to my professor...";
+```php
+echo "When I said this to my mentor...";
 ```
 ```bash
 echo "He replied:" > mylog | cat | pbcopy
@@ -26,7 +26,9 @@ echo "He replied:" > mylog | cat | pbcopy
 ```
 ```bash
 git blame my_idea.txt
-# Plato: 1. Me: 0. ¯\\_(ツ)_/¯
+
+^9f8e7d6 (Plato c. 380 BCE 1) "Original idea."
+# Plato: 1. Me: 0. ¯\_(ツ)_/¯
 ```
 ```bash
 cat << EOF > ./index.html
@@ -57,9 +59,3 @@ Some ideas:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
-
-###### - My goals list:
-- [x] Study hard :smiley:
-- [x] Deep in the learning recived :+1:
-- [ ] Became a great programmer
-- [ ] Get a great job

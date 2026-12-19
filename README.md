@@ -30,11 +30,29 @@ EOF
 
 ## 🧭 Current rabbit holes
 
-- **Linux & command line**: Users, permissions, processes, services, and logs.
-- **Networking**: TCP/IP, DNS, HTTP/HTTPS, and understanding how systems communicate.
-- **Security analysis**: Event and log analysis, alert triage, monitoring, and incident-response fundamentals.
-- **Scripting & automation**: Revisiting programming concepts and applying them with Python and Bash.
-- **Offensive security**: Learning web security, reconnaissance, and assessment techniques in authorized labs.
+## 🧭 Current rabbit holes
+
+- **Command-Line & Shell:** Exploring command-line
+  workflows, shell scripting, and text processing.
+
+- **Regular Expressions:** Learning pattern matching
+  and the differences between regex implementations
+  across tools such as grep, sed, awk, and Vim.
+
+- **Terminal Multiplexing:** Exploring tmux, sessions,
+  panes, and keyboard-driven workflows.
+
+- **Text Editing:** Currently working with VS Code
+  and Obsidian, while exploring modal editing concepts
+  and Vim.
+
+- **Dotfiles & Configuration:** Understanding how
+  development environments can be customized,
+  organized, and version-controlled.
+
+- **Cybersecurity:** Exploring security analysis,
+  Linux, networking, defensive operations, and
+  authorized offensive security labs.
 
 ## 🧠 How I like to approach problems
 
